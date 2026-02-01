@@ -1,0 +1,11 @@
+﻿# --- Python 后端忽略 ---
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# --- Vue 前端忽略 ---
+node_modules/
+dist/
+.DS_Store
+.vscode/
